@@ -1,40 +1,23 @@
-/* DEMO INVENTORY: replace through admin.html and upload this file to assets/. */
+/* Exported from Emirates Abaya World inventory admin. Upload as assets/inventory.js */
 window.EAW_INVENTORY = {
   "storeWhatsapp": "9747793804",
   "products": {
     "abaya-01": {
-      "price": "Add price",
+      "price": "3590/-",
       "variants": [
         {
           "name": "Black",
-          "stock": 3
-        },
-        {
-          "name": "Navy",
           "stock": 0
         },
         {
-          "name": "Mocha",
-          "stock": 2
+          "name": "Navy",
+          "stock": 15
         }
       ]
     },
     "abaya-02": {
-      "price": "Add price",
-      "variants": [
-        {
-          "name": "Black",
-          "stock": 3
-        },
-        {
-          "name": "Navy",
-          "stock": 0
-        },
-        {
-          "name": "Mocha",
-          "stock": 2
-        }
-      ]
+      "price": "600/-",
+      "variants": []
     },
     "abaya-03": {
       "price": "Add price",
