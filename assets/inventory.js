@@ -20,11 +20,11 @@ window.EAW_INVENTORY = {
       "variants": []
     },
     "abaya-03": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
-          "stock": 3
+          "stock": 0
         },
         {
           "name": "Navy",
@@ -32,12 +32,12 @@ window.EAW_INVENTORY = {
         },
         {
           "name": "Mocha",
-          "stock": 2
+          "stock": 0
         }
       ]
     },
     "abaya-04": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -54,7 +54,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "abaya-05": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -71,7 +71,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "abaya-06": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -156,7 +156,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "party-wear-01": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -173,7 +173,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "party-wear-02": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -190,7 +190,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "party-wear-03": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -207,7 +207,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "party-wear-04": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -224,7 +224,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "party-wear-05": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -326,7 +326,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "churidar-01": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Maroon",
@@ -343,7 +343,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "churidar-02": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Maroon",
@@ -377,7 +377,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "churidar-04": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Maroon",
@@ -496,7 +496,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "cord-sets-01": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Beige",
@@ -513,7 +513,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "cord-sets-02": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Beige",
@@ -581,7 +581,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "cord-sets-06": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Beige",
@@ -666,7 +666,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-01": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -683,7 +683,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-02": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -700,7 +700,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-03": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -717,7 +717,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-04": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -734,7 +734,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-05": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -751,7 +751,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-06": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -785,7 +785,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-08": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -819,7 +819,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "gowns-10": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Wine",
@@ -904,7 +904,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "niqab-05": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -921,7 +921,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "niqab-06": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -938,7 +938,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "niqab-07": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -955,7 +955,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "niqab-08": {
-      "price": "Add price",
+      "price": "1000/-",
       "variants": [
         {
           "name": "Black",
@@ -1516,7 +1516,7 @@ window.EAW_INVENTORY = {
       ]
     },
     "qamees-01": {
-      "price": "Add price",
+      "price": "1990/-",
       "variants": [
         {
           "name": "White",
@@ -1528,7 +1528,7 @@ window.EAW_INVENTORY = {
         },
         {
           "name": "Black",
-          "stock": 2
+          "stock": 0
         }
       ]
     },
